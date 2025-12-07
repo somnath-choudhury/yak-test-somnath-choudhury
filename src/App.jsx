@@ -3,7 +3,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 import Navbar from './Navbar'
-import { Star } from 'lucide-react'
+import { Star, TrendingUp } from 'lucide-react'
 
 function App() {
 
@@ -57,8 +57,12 @@ function App() {
         className='w-100 h-100 rounded-xl mx-auto mb-4 object-cover'
         />
         
-        <div className='absolute -bottom-4 left-4 bg-white shadow-lg px-4 py-2 rounded-xl flex items-center gap-2 border'>
-
+        <div className='absolute -bottom-1 left-4 bg-white shadow-lg px-4 py-2 rounded-xl flex items-center gap-2 border'>
+          <span className='text-green-600 text-xl'><TrendingUp color="#0fe61d" /></span>
+          <div>
+            <p className='text-sm font-semibold'>Live Trading</p>
+            <p className='text-xs text-gray-600'>500+ Sessions</p>
+          </div>
         </div>
         
       </div>
